@@ -230,7 +230,7 @@ PralaxStudios/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/MahiX46/Pralax-Music-Streaming-Web-App.git
+git clone  https://github.com/syedmohammadsabir126/Pralax-Music-Streaming-Web-App-main.git
 ```
 
 ### 2. Open the Project
