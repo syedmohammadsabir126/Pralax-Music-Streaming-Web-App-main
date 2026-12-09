@@ -1,0 +1,3 @@
+[build]
+  command = "mkdir -p dist && cp frontend/*.html dist/ && cp -R css js images dist/ && cp images/Sidebar.png dist/images/sidebar.png"
+  publish = "dist"
