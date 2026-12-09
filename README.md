@@ -359,8 +359,7 @@ LinkedIn Article:
 
 Repository:
 
-https://github.com/MahiX46/Pralax-Music-Streaming-Web-App
-
+https://github.com/syedmohammadsabir126/Pralax-Music-Streaming-Web-App-main.git
 ---
 
 ## ⚠️ Note
