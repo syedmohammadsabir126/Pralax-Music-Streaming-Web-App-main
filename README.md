@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎵 Pralax – Music Streaming Web Application
 
 Pralax is a web-based music streaming application developed as part of the Software Development Course (SDC).
@@ -375,3 +376,6 @@ Users who run the project locally should provide their own authorized audio file
 **Pralax Team**  
 KL University, Vaddeswaram  
 B.Tech ECE
+=======
+# Pralax-Music-Streaming-Web-App-main
+>>>>>>> 198fe092c889f933084a52f3276b09201e9b90f9
